@@ -1,0 +1,6 @@
+
+venv/
+__pycache__/
+sheq.db
+*.pyc
+instance/
